@@ -1,6 +1,6 @@
 cask "bombcad" do
-  version "0.9.0"
-  sha256 "7142181c6f2ecd7837453886d9378a00952a5bd5293f2a23be9f82526a2d9ae7"
+  version "0.10.0"
+  sha256 "03cc9d796dfd7d6d6f1ab5dcb271b03d084a6f06a49c62fb5e512cca3d29a7a0"
 
   url "https://github.com/emmettl/bombcad/releases/download/v#{version}/BombCAD-#{version}-macos-arm64.zip"
   name "BombCAD"
