@@ -13,7 +13,7 @@ cask "bombcad" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :sequoia
+  depends_on macos: :golden_gate
 
   app "BombCAD.app"
   binary "#{appdir}/BombCAD.app/Contents/MacOS/BombCAD", target: "bombcad"
